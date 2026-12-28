@@ -1,0 +1,37 @@
+# 2. Pseudocode
+# Pseudocode Dijkstra
+#
+# DIJKSTRA ( graph, source, target ):
+#   // Inisialisasi
+#   untuk semua v dalam graph :
+#     dist [v] = ∞
+#     prev [v] = null
+#   dist [ source ] = 0
+#   Q = semua vertex ( priority queue )
+#
+#   // Loop utama
+#   selama Q tidak kosong :
+#     u = vertex dengan dist terkecil di Q
+#     hapus u dari Q
+#
+#     jika u == target : break
+#
+#     untuk setiap tetangga v dari u :
+#       alt = dist [u] + w (u, v)
+#       jika alt < dist [v]
+#         dist [v] = alt // relaksasi
+#         prev [v] = u
+#
+#   // Rekonstruksi path
+#   kembalikan path melalui prev [ ]
+#   kembalikan dist [ target ]
+#
+# Penjelasan:
+# Pseudocode ini menjelaskan Algoritma Dijkstra untuk mencari jalur terpendek dari
+# source ke target pada graf berbobot non-negatif : mula-mula semua jarak
+# diinisialisasi tak terhingga (∞) kecuali source yang bernilai 0 serta antrean prioritas
+# Q disiapkan ; lalu selama Q tidak kosong , simpul u berjarak terkecil diperbarui (berhenti
+# jika u == target ) dan jarak tetangga v diperbarui (relaksasi) jika jalur lewat u lebih
+# pendek dengan mencatat prev [v] = u ; akhirnya jalur disusun ulang lewat prev []
+# dan total jarak dist [ target] dikembalikan .
+
